@@ -1,8 +1,10 @@
 <div align="center">
 
+<img src="assets/header.svg" alt="Header Luis Llatas" width="100%" />
+
 # Hola, soy **Luis Llatas** 👋
 
-### Full Stack Developer · Frontend Developer · Backend Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=480&lines=Full+Stack+Developer;Java+%7C+Spring+Boot;TypeScript+%7C+Angular;Construyendo+APIs+y+microservicios" alt="Typing SVG" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Ver_en_línea-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://luiseduardodev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eduardollatas)
@@ -130,6 +132,12 @@ Análisis orientado a objetos (UML/RUP), bases de datos relacionales, redes y de
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luisllatas-dev&show_icons=true&theme=tokyonight&locale=es&hide_border=true" alt="Estadísticas de GitHub" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisllatas-dev&layout=compact&theme=tokyonight&locale=es&hide_border=true" alt="Lenguajes más usados" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luisllatas-dev&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad" width="100%" />
 </div>
 
 ---
