@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Header Luis Llatas" width="100%" />
-
-# Hola, soy **Luis Llatas** 👋
+<img src="assets/header.svg" alt="¡Hola! Soy Luis Llatas — Full Stack Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=480&lines=Full+Stack+Developer;Java+%7C+Spring+Boot;TypeScript+%7C+Angular;Construyendo+APIs+y+microservicios" alt="Typing SVG" />
 

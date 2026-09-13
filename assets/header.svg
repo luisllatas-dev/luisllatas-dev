@@ -1,33 +1,213 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="180" viewBox="0 0 900 180" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="200" viewBox="0 0 900 200" preserveAspectRatio="xMidYMid slice">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a">
-        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#0f172a" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#1e1b4b">
-        <animate attributeName="stop-color" values="#1e1b4b;#312e81;#1e1b4b" dur="8s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#0f172a">
-        <animate attributeName="stop-color" values="#0f172a;#4c1d95;#0f172a" dur="8s" repeatCount="indefinite"/>
-      </stop>
+    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
     </linearGradient>
     <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#7c3aed" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
     </linearGradient>
+    <radialGradient id="vignette" cx="50%" cy="45%" r="55%">
+      <stop offset="60%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.75"/>
+    </radialGradient>
   </defs>
-  <rect width="900" height="180" fill="url(#bg)"/>
-  <circle cx="120" cy="40" r="60" fill="#7c3aed" opacity="0.12">
-    <animate attributeName="cy" values="40;60;40" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="780" cy="150" r="80" fill="#38bdf8" opacity="0.10">
-    <animate attributeName="cy" values="150;130;150" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="650" cy="30" r="36" fill="#f472b6" opacity="0.10">
-    <animate attributeName="cx" values="650;680;650" dur="9s" repeatCount="indefinite"/>
-  </circle>
-  <text x="450" y="88" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">Luis Llatas</text>
-  <text x="450" y="122" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#c4b5fd">Full Stack Developer</text>
-  <rect x="250" y="140" width="400" height="2" fill="url(#line)"/>
+
+  <!-- fondo negro -->
+  <rect width="900" height="200" fill="#000000"/>
+
+  <!-- lluvia binaria: columnas de 0/1 -->
+  <g font-family="Consolas, Monaco, monospace" font-size="13" fill="#22c55e">
+    <!-- col 1 -->
+    <text x="30" y="-20" opacity="0.9">1
+      <animate attributeName="y" values="-20;220" dur="3.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="30" y="-40" opacity="0.55">0
+      <animate attributeName="y" values="-40;200" dur="3.2s" begin="0.15s" repeatCount="indefinite"/>
+    </text>
+    <text x="30" y="-60" opacity="0.35">1
+      <animate attributeName="y" values="-60;180" dur="3.2s" begin="0.3s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 2 -->
+    <text x="80" y="-50" opacity="0.85">0
+      <animate attributeName="y" values="-50;230" dur="2.8s" begin="0.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="80" y="-75" opacity="0.5">1
+      <animate attributeName="y" values="-75;205" dur="2.8s" begin="0.55s" repeatCount="indefinite"/>
+    </text>
+    <text x="80" y="-100" opacity="0.3">0
+      <animate attributeName="y" values="-100;180" dur="2.8s" begin="0.7s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 3 -->
+    <text x="130" y="-30" opacity="0.9">1
+      <animate attributeName="y" values="-30;220" dur="3.5s" begin="0.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="130" y="-55" opacity="0.55">1
+      <animate attributeName="y" values="-55;195" dur="3.5s" begin="0.35s" repeatCount="indefinite"/>
+    </text>
+    <text x="130" y="-80" opacity="0.35">0
+      <animate attributeName="y" values="-80;170" dur="3.5s" begin="0.5s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 4 -->
+    <text x="180" y="-45" opacity="0.8">0
+      <animate attributeName="y" values="-45;225" dur="3s" begin="0.1s" repeatCount="indefinite"/>
+    </text>
+    <text x="180" y="-70" opacity="0.5">1
+      <animate attributeName="y" values="-70;200" dur="3s" begin="0.25s" repeatCount="indefinite"/>
+    </text>
+    <text x="180" y="-95" opacity="0.3">0
+      <animate attributeName="y" values="-95;175" dur="3s" begin="0.4s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 5 -->
+    <text x="230" y="-25" opacity="0.95">1
+      <animate attributeName="y" values="-25;230" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="230" y="-50" opacity="0.6">0
+      <animate attributeName="y" values="-50;205" dur="2.6s" begin="0.65s" repeatCount="indefinite"/>
+    </text>
+    <text x="230" y="-75" opacity="0.35">1
+      <animate attributeName="y" values="-75;180" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 6 -->
+    <text x="290" y="-60" opacity="0.85">0
+      <animate attributeName="y" values="-60;220" dur="3.4s" begin="0.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="290" y="-85" opacity="0.5">1
+      <animate attributeName="y" values="-85;195" dur="3.4s" begin="0.45s" repeatCount="indefinite"/>
+    </text>
+    <text x="290" y="-110" opacity="0.3">1
+      <animate attributeName="y" values="-110;170" dur="3.4s" begin="0.6s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 7 -->
+    <text x="350" y="-35" opacity="0.9">1
+      <animate attributeName="y" values="-35;225" dur="2.9s" begin="0.15s" repeatCount="indefinite"/>
+    </text>
+    <text x="350" y="-60" opacity="0.55">0
+      <animate attributeName="y" values="-60;200" dur="2.9s" begin="0.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="350" y="-85" opacity="0.35">1
+      <animate attributeName="y" values="-85;175" dur="2.9s" begin="0.45s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 8 -->
+    <text x="410" y="-55" opacity="0.8">0
+      <animate attributeName="y" values="-55;230" dur="3.1s" begin="0.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="410" y="-80" opacity="0.5">1
+      <animate attributeName="y" values="-80;205" dur="3.1s" begin="0.55s" repeatCount="indefinite"/>
+    </text>
+    <text x="410" y="-105" opacity="0.3">0
+      <animate attributeName="y" values="-105;180" dur="3.1s" begin="0.7s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 9 -->
+    <text x="470" y="-20" opacity="0.95">1
+      <animate attributeName="y" values="-20;220" dur="2.7s" begin="0.25s" repeatCount="indefinite"/>
+    </text>
+    <text x="470" y="-45" opacity="0.6">1
+      <animate attributeName="y" values="-45;195" dur="2.7s" begin="0.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="470" y="-70" opacity="0.35">0
+      <animate attributeName="y" values="-70;170" dur="2.7s" begin="0.55s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 10 -->
+    <text x="530" y="-40" opacity="0.85">0
+      <animate attributeName="y" values="-40;225" dur="3.3s" begin="0.1s" repeatCount="indefinite"/>
+    </text>
+    <text x="530" y="-65" opacity="0.5">1
+      <animate attributeName="y" values="-65;200" dur="3.3s" begin="0.25s" repeatCount="indefinite"/>
+    </text>
+    <text x="530" y="-90" opacity="0.3">0
+      <animate attributeName="y" values="-90;175" dur="3.3s" begin="0.4s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 11 -->
+    <text x="590" y="-50" opacity="0.9">1
+      <animate attributeName="y" values="-50;230" dur="3s" begin="0.35s" repeatCount="indefinite"/>
+    </text>
+    <text x="590" y="-75" opacity="0.55">0
+      <animate attributeName="y" values="-75;205" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="590" y="-100" opacity="0.35">1
+      <animate attributeName="y" values="-100;180" dur="3s" begin="0.65s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 12 -->
+    <text x="650" y="-30" opacity="0.85">0
+      <animate attributeName="y" values="-30;220" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="650" y="-55" opacity="0.5">1
+      <animate attributeName="y" values="-55;195" dur="2.8s" begin="0.35s" repeatCount="indefinite"/>
+    </text>
+    <text x="650" y="-80" opacity="0.3">0
+      <animate attributeName="y" values="-80;170" dur="2.8s" begin="0.5s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 13 -->
+    <text x="710" y="-45" opacity="0.9">1
+      <animate attributeName="y" values="-45;225" dur="3.2s" begin="0.45s" repeatCount="indefinite"/>
+    </text>
+    <text x="710" y="-70" opacity="0.55">1
+      <animate attributeName="y" values="-70;200" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="710" y="-95" opacity="0.35">0
+      <animate attributeName="y" values="-95;175" dur="3.2s" begin="0.75s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 14 -->
+    <text x="770" y="-25" opacity="0.95">0
+      <animate attributeName="y" values="-25;230" dur="2.9s" begin="0.15s" repeatCount="indefinite"/>
+    </text>
+    <text x="770" y="-50" opacity="0.6">1
+      <animate attributeName="y" values="-50;205" dur="2.9s" begin="0.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="770" y="-75" opacity="0.35">0
+      <animate attributeName="y" values="-75;180" dur="2.9s" begin="0.45s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 15 -->
+    <text x="830" y="-40" opacity="0.85">1
+      <animate attributeName="y" values="-40;220" dur="3.4s" begin="0.3s" repeatCount="indefinite"/>
+    </text>
+    <text x="830" y="-65" opacity="0.5">0
+      <animate attributeName="y" values="-65;195" dur="3.4s" begin="0.45s" repeatCount="indefinite"/>
+    </text>
+    <text x="830" y="-90" opacity="0.3">1
+      <animate attributeName="y" values="-90;170" dur="3.4s" begin="0.6s" repeatCount="indefinite"/>
+    </text>
+    <!-- col 16 -->
+    <text x="870" y="-55" opacity="0.8">0
+      <animate attributeName="y" values="-55;225" dur="3.1s" begin="0.5s" repeatCount="indefinite"/>
+    </text>
+    <text x="870" y="-80" opacity="0.45">1
+      <animate attributeName="y" values="-80;200" dur="3.1s" begin="0.65s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- capa para legibilidad del texto -->
+  <rect width="900" height="200" fill="url(#vignette)"/>
+  <rect width="900" height="200" fill="#000000" opacity="0.35"/>
+
+  <!-- saludo -->
+  <text x="450" y="72" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#86efac" opacity="0">
+    ¡Hola! Soy
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.2s" fill="freeze"/>
+  </text>
+
+  <text x="450" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="url(#nameGrad)" opacity="0">
+    Luis Llatas
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.7s" fill="freeze"/>
+  </text>
+
+  <rect x="612" y="92" width="3" height="32" fill="#4ade80" opacity="0">
+    <animate attributeName="opacity" values="0;1;0" dur="1s" begin="1.3s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="450" y="152" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#d1fae5" opacity="0">
+    Full Stack Developer
+    <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.4s" fill="freeze"/>
+  </text>
+
+  <rect x="280" y="168" width="340" height="2" fill="url(#line)" opacity="0">
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.8s" fill="freeze"/>
+  </rect>
 </svg>
