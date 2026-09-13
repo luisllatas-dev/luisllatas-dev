@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="¡Hola! Soy Luis Llatas — Full Stack Developer" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=800&color=7C3AED&center=true&vCenter=true&width=480&lines=Full+Stack+Developer;Java+%7C+Spring+Boot;TypeScript+%7C+Angular;Construyendo+APIs+y+microservicios" alt="Typing SVG" />
+---
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Ver_en_línea-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://luiseduardodev.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eduardollatas)
@@ -121,7 +121,7 @@ Lideré y desarrollé este proyecto para gestionar el ciclo de vida de tickets d
 
 **Tecnología Superior en Gestión de Sistemas de Información**  
 ZEGEL IPAE · Egreso estimado: diciembre 2027  
-Análisis orientado a objetos (UML/RUP), bases de datos relacionales, redes y desarrollo de software.
+Análisis orientado a objetos (UML/RUP), bases de datos relacionales, redes, ciberseguridad y desarrollo de software.
 
 ---
 
@@ -144,7 +144,7 @@ Análisis orientado a objetos (UML/RUP), bases de datos relacionales, redes y de
 
 ### Contacto
 
-¿Buscas un **Java Backend Developer** junior con ganas de aportar?
+¿Buscas un **Full StackDeveloper** con ganas de aportar?
 
 [![Email](https://img.shields.io/badge/Email-luiseduardollatas%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luiseduardollatas@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardollatas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eduardollatas)
