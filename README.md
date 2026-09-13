@@ -128,14 +128,14 @@ Análisis orientado a objetos (UML/RUP), bases de datos relacionales, redes, cib
 ## Estadísticas de GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=luisllatas-dev&show_icons=true&theme=tokyonight&locale=es&hide_border=true" alt="Estadísticas de GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisllatas-dev&layout=compact&theme=tokyonight&locale=es&hide_border=true" alt="Lenguajes más usados" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luisllatas-dev&theme=tokyonight" alt="Estadísticas de GitHub" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luisllatas-dev&theme=tokyonight" alt="Repos por lenguaje" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luisllatas-dev&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=luisllatas-dev&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
 </div>
 
 ---
