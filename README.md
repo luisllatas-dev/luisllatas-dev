@@ -144,7 +144,7 @@ Análisis orientado a objetos (UML/RUP), bases de datos relacionales, redes, cib
 
 ### Contacto
 
-¿Buscas un **Full StackDeveloper** con ganas de aportar?
+¿Buscas un **Full Stack Developer** con ganas de aportar?
 
 [![Email](https://img.shields.io/badge/Email-luiseduardollatas%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luiseduardollatas@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-eduardollatas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eduardollatas)
