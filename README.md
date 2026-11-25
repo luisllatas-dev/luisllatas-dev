@@ -4,7 +4,7 @@
 
 ---
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Ver_en_línea-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://luiseduardodev.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Ver_en_línea-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://luiseduardo.online/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eduardollatas)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luiseduardollatas@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-luisllatas--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/luisllatas-dev)
